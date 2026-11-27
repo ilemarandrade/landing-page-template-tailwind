@@ -2,6 +2,7 @@
 // Funciona con un <button id="boton-tema"> que tú creas en el <header> de index.html.
 
 // Nombre con el que guardamos la preferencia en el navegador.
+// tema/tema.js lee esta misma clave al cargar para aplicar el modo sin parpadeo.
 const CLAVE_TEMA = 'tema';
 
 // La etiqueta <html>: ahí ponemos o quitamos la clase "dark".
@@ -52,7 +53,7 @@ function aplicarTema(oscuro, boton) {
 // Busca el botón en la página (puede no existir todavía).
 const botonTema = document.getElementById('boton-tema');
 
-// Al cargar: aplica el modo guardado (si había uno).
+// Al cargar: aplica el modo guardado (tema.js ya lo hizo; aquí sincronizamos el botón).
 aplicarTema(leerPreferencia() === 'oscuro', botonTema);
 
 if (botonTema) {

@@ -1,0 +1,87 @@
+/*
+  Este es TU TEMA. Cambia un valor, guarda y mira cómo cambia toda la página.
+
+  Nota: aquí NO va @import "tailwindcss"; porque el CDN de index.html ya incluye Tailwind.
+*/
+
+/* ==========================================================================
+   1. MODO OSCURO POR CLASE
+   --------------------------------------------------------------------------
+   Por defecto, la variante dark: sigue la configuración del sistema operativo.
+   Con esta línea, dark: se activa cuando <html> tiene la clase "dark"
+   (la pone y la quita js/main.js al pulsar el botón id="boton-tema").
+   Genera: la variante dark: en cualquier clase, por ejemplo dark:bg-brand-900.
+   ========================================================================== */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==========================================================================
+   2. TOKENS DEL TEMA (@theme)
+   --------------------------------------------------------------------------
+   Cada variable de @theme crea clases nuevas según su prefijo (namespace).
+   Cambia los valores o agrega variables nuevas con el mismo prefijo.
+   ========================================================================== */
+@theme {
+  /* Descomenta la siguiente línea para BORRAR la paleta de colores de Tailwind
+     (red, blue, gray...) y quedarte solo con los colores que definas aquí.
+     Sin ella, tus colores se SUMAN a la paleta por defecto. */
+  /* --color-*: initial; */
+
+  /* --- Colores ---------------------------------------------------------
+     Genera: bg-brand-500, text-brand-700, border-brand-200, ring-brand-400...
+     (50 es el más claro, 900 el más oscuro). */
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-300: #93c5fd;
+  --color-brand-400: #60a5fa;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+  --color-brand-900: #1e3a8a;
+
+  /* --- Tipografía ------------------------------------------------------
+     Genera: font-display (títulos) y font-body (textos).
+     Son fuentes que ya vienen en el sistema operativo: no hay que descargar nada. */
+  --font-display: ui-rounded, "Segoe UI", system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* --- Forma -----------------------------------------------------------
+     Genera: rounded-card y shadow-soft. */
+  --radius-card: 1rem;
+  --shadow-soft: 0 10px 30px -12px rgb(15 23 42 / 0.25);
+
+  /* --- Breakpoint ------------------------------------------------------
+     Genera: la variante xs: (pantallas desde 30rem = 480px), por ejemplo xs:flex. */
+  --breakpoint-xs: 30rem;
+
+  /* --- Animación -------------------------------------------------------
+     Genera: animate-wiggle. La animación usa los @keyframes de abajo. */
+  --animate-wiggle: wiggle 0.6s ease-in-out infinite;
+
+  @keyframes wiggle {
+    0%,
+    100% {
+      transform: rotate(-3deg);
+    }
+    50% {
+      transform: rotate(3deg);
+    }
+  }
+}
+
+/* ==========================================================================
+   3. UTILIDADES PROPIAS (@utility)
+   --------------------------------------------------------------------------
+   Crea clases tuyas que juntan varias clases de Tailwind con @apply.
+   Úsalas cuando repitas el mismo grupo de clases muchas veces.
+   Genera: btn y btn-primary (y funcionan con variantes: hover:btn-primary, md:btn...).
+   Ejemplo en el HTML: <a class="btn btn-primary">Hablemos</a>
+   ========================================================================== */
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-card px-5 py-2.5 font-body font-semibold transition;
+}
+
+@utility btn-primary {
+  @apply bg-brand-600 text-white shadow-soft hover:bg-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 active:bg-brand-800;
+}

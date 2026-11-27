@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi portafolio</title>
+
+    <!-- Carga Tailwind CSS v4 desde el CDN: genera las clases que escribas en este HTML. -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Carga tu tema (tema/tema.css) y se lo entrega a Tailwind. -->
+    <script src="./tema/tema.js"></script>
+  </head>
+  <body>
+    <!--
+      Escribe aquí tu portafolio. Cada comentario marca una sección: reemplázalo por tu HTML.
+    -->
+
+    <!--
+      1. HEADER
+      Etiqueta: <header>
+      Contenido:
+        - Tu nombre como logo.
+        - Un <nav> con enlaces a Proyectos (#proyectos), Ruta (#ruta),
+          Sistema (#sistema) y Contacto (#contacto).
+        - Un <button id="boton-tema"> con aria-label (por ejemplo "Activar modo oscuro")
+          para cambiar entre modo claro y oscuro. js/main.js lo busca por ese id.
+      Practica: flex, gap, justify-between y ocultar el nav en móvil
+      (oculto por defecto y visible desde un breakpoint).
+    -->
+
+    <!--
+      2. HERO "Aprendiendo Tailwind"
+      Etiqueta: <section id="inicio">
+      Contenido:
+        - Un título principal (<h1>).
+        - Un párrafo de presentación: quién eres y qué estás aprendiendo.
+        - Dos enlaces: "Ver mis proyectos" (#proyectos) y "Hablemos" (#contacto).
+      Practica: tamaños de texto, espaciado y botones con estados (hover, focus).
+    -->
+
+    <!--
+      3. "Creando cards"
+      Etiqueta: <section id="proyectos">
+      Contenido:
+        - Un título de sección (<h2>).
+        - Tres <article>, uno por proyecto, cada uno con: título, descripción,
+          etiquetas (las tecnologías que usaste) y un enlace para verlo.
+      Practica: padding, radio de bordes, sombra, grid y group-hover
+      (que algo dentro de la card cambie cuando pasas el mouse por la card).
+    -->
+
+    <!--
+      4. "Estados e interacción"
+      Etiqueta: <section>
+      Contenido:
+        - Un título de sección (<h2>).
+        - Un mismo botón repetido cinco veces, mostrando cada estado:
+          normal, hover, focus-visible, active y disabled.
+      Practica: variantes de estado (hover:, focus-visible:, active:, disabled:).
+    -->
+
+    <!--
+      5. "Layout responsive"
+      Etiqueta: <section id="ruta">
+      Contenido:
+        - Un título de sección (<h2>).
+        - Tu ruta de aprendizaje en 6 pasos (por ejemplo: HTML, CSS, Tailwind,
+          JavaScript, Git, tu primer proyecto). Puede ser una lista <ol>.
+      Practica: una grilla de 1 columna en móvil, 2 columnas desde sm
+      y 3 columnas desde lg.
+    -->
+
+    <!--
+      6. "Modo claro y oscuro"
+      Etiqueta: <section>
+      Contenido:
+        - Un título de sección (<h2>).
+        - Una card que se vea distinta en cada modo (fondo, texto, borde).
+      Practica: la variante dark: (se activa con el botón del header).
+    -->
+
+    <!--
+      7. "Mi sistema de diseño"
+      Etiqueta: <section id="sistema">
+      Contenido:
+        - Un título de sección (<h2>).
+        - Muestras de los tokens de tu tema: los colores de tu marca,
+          tu fuente, tu radio de card y tu sombra.
+      Practica: usar las clases que generan tus variables de tema/tema.css
+      (por ejemplo, las de --color-brand-*, --font-display, --radius-card, --shadow-soft).
+    -->
+
+    <!--
+      8. "Lo que estoy practicando"
+      Etiqueta: <section>
+      Contenido:
+        - Un título de sección (<h2>).
+        - Una lista de habilidades, cada una con su nombre y una barra de progreso.
+      Practica: valores arbitrarios como w-[72%] o w-(--progreso)
+      (una variable CSS definida en el propio elemento).
+    -->
+
+    <!--
+      9. "Contacto"
+      Etiqueta: <section id="contacto">
+      Contenido:
+        - Un título de sección (<h2>).
+        - Un <form> con un <label> para cada campo: nombre, correo y mensaje
+          (usa <input> y <textarea>).
+        - Un mensaje de error para el correo que solo aparezca si el correo no es válido.
+        - Un botón para enviar.
+      Practica: estados de inputs (focus:, placeholder:), peer e invalid:
+      (mostrar el error cuando el input anterior es inválido).
+    -->
+
+    <!--
+      10. FOOTER
+      Etiqueta: <footer>
+      Contenido:
+        - Una frase corta (por ejemplo, quién eres o un agradecimiento).
+        - Enlaces a tu GitHub, tu LinkedIn y tu correo (mailto:).
+    -->
+
+    <!-- Lógica de la página: activa el modo oscuro con el botón id="boton-tema". -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>

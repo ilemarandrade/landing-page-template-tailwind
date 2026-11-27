@@ -1,0 +1,7 @@
+# Archivos que crea el sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración personal de VS Code (se comparte solo la lista de extensiones recomendadas)
+.vscode/*
+!.vscode/extensions.json

@@ -1,7 +1,9 @@
 /*
   Este es TU TEMA. Cambia un valor, guarda y mira cómo cambia toda la página.
 
-  Nota: aquí NO va @import "tailwindcss"; porque el CDN de index.html ya incluye Tailwind.
+  Nota: aquí NO se importa Tailwind porque el CDN de index.html ya lo incluye.
+  No escribas la palabra "arroba-import" en este archivo (ni siquiera en un comentario):
+  si el CDN la encuentra, deja de cargar Tailwind y fallan todas las clases.
 */
 
 /* ==========================================================================

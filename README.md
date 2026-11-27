@@ -50,7 +50,7 @@ git clone <url-del-repositorio>
 
 Descarga el ZIP del repositorio y descomprímelo en una carpeta de tu computadora.
 
-Después, en VS Code: **File → Open Folder** (Archivo → Abrir carpeta) y elige la carpeta `tailwind-portafolio`.
+Después, en VS Code: **File → Open Folder** (Archivo → Abrir carpeta) y elige la carpeta del proyecto (la que contiene `index.html`).
 
 ---
 

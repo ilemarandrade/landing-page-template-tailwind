@@ -43,7 +43,7 @@ Es una **base vacía** para que construyas tu portafolio aprendiendo Tailwind CS
 **Opción A: con git**
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/ilemarandrade/landing-page-template-tailwind.git
 ```
 
 **Opción B: descargando el ZIP**

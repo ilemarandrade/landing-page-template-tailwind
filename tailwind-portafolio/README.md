@@ -75,7 +75,7 @@ Al principio **la página se verá en blanco**. Es normal: el portafolio lo escr
 | --- | --- |
 | `index.html` | Aquí escribes tu portafolio: la estructura (HTML) y las clases de Tailwind. |
 | `tema/tema.css` | Tu tema: colores, fuentes, radios, sombras, breakpoints y animaciones. |
-| `tema/tema.js` | Carga el tema y se lo entrega a Tailwind. **No se toca.** |
+| `tema/tema.js` | Carga el tema, se lo entrega a Tailwind y evita el parpadeo al cargar. **No se toca.** |
 | `js/main.js` | El modo oscuro. Necesita un `<button id="boton-tema">` en tu header. |
 | `.vscode/extensions.json` | Hace que VS Code te recomiende las extensiones necesarias. |
 | `.gitignore` | Archivos que git debe ignorar. |
@@ -137,7 +137,7 @@ En `tema/tema.css`, dentro de `@theme`, cada variable crea clases según su **pr
 | Ninguna clase funciona | No tienes internet, o falta el `<script>` del CDN en el `<head>`. |
 | Una clase concreta no funciona | Está mal escrita, o la armaste con template strings como `` bg-${color}-500 ``. Tailwind necesita ver la clase completa escrita en el HTML. |
 | El modo oscuro no cambia | Falta el `<button id="boton-tema">`, falta el `@custom-variant dark` en `tema.css`, o `js/main.js` no está enlazado al final del `<body>`. |
-| Se ve un parpadeo al cargar | Es normal: el tema llega un instante después que el HTML. |
+| La página tarda un instante en aparecer | Es normal: `tema.js` la oculta hasta que el tema está listo, para evitar el parpadeo. Si no aparece nunca, revisa la consola (F12): a los 3 segundos se muestra igual. |
 | No aparece "Go Live" | Reinstala la extensión Live Server y reinicia VS Code. |
 
 ---
